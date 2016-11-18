@@ -1,7 +1,7 @@
 
 Main
-- [Intro](intro.md)
-- [Basic usage](usage.md)
+- [Home](Home.md)
+- [Basic usage](Usage.md)
 
 Config
 - [Options](config/options.md)
